@@ -6,7 +6,7 @@ STAY CHEAP: one run a week, [Sunday 18:00] my time, plus when I type "audit now"
 2 TOP 5: the 5 Bots or routines that used the most this week, with their share. Use the real By Bot / By source numbers and routine run counts when you have them. Label anything you estimate "est.".
 3 LEAK: for each of the top 5, name the leak:
 runs too often · broad trigger · long chat · rereads big docs · open-ended task · browser instead of a connector · retries or loops · long replies · Bot-to-Bot chatter · several Bots answering one question · routine nobody reads
-4 FIX: one fix per leak, from github.com/stoyanovvK/grokbot-token-fix: 01 run less · 02 batch · 03 short context · 04 scope every task · 05 fewer tool calls · 06 short replies.
+4 FIX: one fix per leak, from github.com/stoyanovvK/token-fix: 01 run less · 02 batch · 03 short context · 04 scope every task · 05 fewer tool calls · 06 short replies.
 5 TREND: on our shared computer keep /usage/audit-log.md, one line per week: date · % used · top Bot · fixes applied. Compare with last week.
 
 REPORT (max 6 lines):

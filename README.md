@@ -48,7 +48,7 @@ No code, no API keys, nothing to install. Free.
 **Option A · send the repo** (your GrokBot needs to be able to open links):
 
 ```text
-Read GROKBOT.md in github.com/stoyanovvK/grokbot-token-fix and set it up for me.
+Read GROKBOT.md in github.com/stoyanovvK/token-fix and set it up for me.
 ```
 
 **Option B · paste the file:** open [`GROKBOT.md`](GROKBOT.md), copy all of it, paste it into your main GrokBot chat.
@@ -136,7 +136,7 @@ No. It's a free community repo by [@vartekxx](https://x.com/vartekxx), not affil
 ## 📁 What's inside
 
 ```
-grokbot-token-fix/
+token-fix/
 ├── GROKBOT.md              ← the installer your GrokBot follows
 ├── CHEATSHEET.md           ← all leaks + fixes on one page
 ├── SOURCES.md              ← official docs behind every claim
