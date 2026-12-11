@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="assets/banner.png" alt="GrokBot Token Fix: your limit isn't small, it leaks" width="100%">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/fixes-7-ef4f86?style=flat-square" alt="7 fixes">
   <img src="https://img.shields.io/badge/install-1%20file-8b5cf6?style=flat-square" alt="1 file install">
   <img src="https://img.shields.io/badge/code-0%20lines-4f7cff?style=flat-square" alt="0 code">
@@ -140,15 +136,14 @@ token-fix/
 ├── GROKBOT.md              ← the installer your GrokBot follows
 ├── CHEATSHEET.md           ← all leaks + fixes on one page
 ├── SOURCES.md              ← official docs behind every claim
-├── fixes/
-│   ├── 01-run-less/        README.md + prompt.txt
-│   ├── 02-batch/
-│   ├── 03-short-context/
-│   ├── 04-scope-every-task/
-│   ├── 05-fewer-tool-calls/
-│   ├── 06-short-replies/
-│   └── 07-weekly-audit/
-└── assets/banner.png
+└── fixes/
+    ├── 01-run-less/        README.md + prompt.txt
+    ├── 02-batch/
+    ├── 03-short-context/
+    ├── 04-scope-every-task/
+    ├── 05-fewer-tool-calls/
+    ├── 06-short-replies/
+    └── 07-weekly-audit/
 ```
 
 ---
